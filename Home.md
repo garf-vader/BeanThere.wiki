@@ -3,8 +3,10 @@ Welcome to the BeanThere wiki!
 Planned Structure / Roadmap :
 
 BeanThere:
-* UI
-* Rating Database
+* Frontend
+ * UI (Kotlin)
+* Backend
+ * Rating Database (MySQL)
   * Drink Type 
   * Roast (Light -> Dark)
   * Taste (1 > 5) or Likert scale
@@ -12,7 +14,11 @@ BeanThere:
   * Price (Localised)
   * Notes (like letterboxed)
   * 
-* Cafe Database
+ * Cafe Database (MySQL)
   * Bean Choices (more the better)
-  *
-* Geo tracking
+  * Average Taste Rating
+  * Average Price (Last X months, normalise somehow)
+ * Database API (SQLAlchemy)
+ * Cafe Scraping (Python)
+ * User Account Handling (?)
+ * Geo tracking (Probably API like Google Maps)
