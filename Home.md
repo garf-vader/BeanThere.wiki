@@ -7,13 +7,12 @@ BeanThere:
  * UI (Kotlin)
 * Backend
  * Rating Database (MySQL)
-  * Drink Type 
-  * Roast (Light -> Dark)
-  * Taste (1 > 5) or Likert scale
-  * Bitterness? Too Bitter, Good idk
-  * Price (Localised)
-  * Notes (like letterboxed)
-  * 
+   * Drink Type 
+   * Roast (Light -> Dark)
+   * Taste (1 > 5) or Likert scale
+   * Bitterness? Too Bitter, Good idk
+   * Price (Localised)
+   * Notes (like letterboxed)
  * Cafe Database (MySQL)
   * Bean Choices (more the better)
   * Average Taste Rating
